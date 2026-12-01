@@ -1,9 +1,9 @@
 {
-  "version": "1.6.0",
-  "notes": "A whole new look: fantasy RPG style.",
+  "version": "1.8.0",
+  "notes": "A painted world map, a house to furnish for Georgia, Jalen's Boba Shop loyalty card, Princess Georgia outfits, and Charity joins the boss fights.",
   "files": {
     "QueryQuest.html": {
-      "sha256": "ecf2485117d686f2a9f827763c12ad85a62ca6a15cdd68bb393522804c0dd3fc"
+      "sha256": "c79c7423f33e3d534bb4ceb716a68d946fa9691d0870b67ff066a89529eefa43"
     },
     "server.py": {
       "sha256": "673d8e96cf0bb1f4543fb9df43f853150c05a032ba0ba61cff40d53c563fbb80"
