@@ -1,9 +1,9 @@
 {
-  "version": "1.4.0",
-  "notes": "Save codes: move your progress between computers.",
+  "version": "1.6.0",
+  "notes": "A whole new look: fantasy RPG style.",
   "files": {
     "QueryQuest.html": {
-      "sha256": "4fbafe2f9926fe5957b338c518c099ef8cb1e5a63af4fe4d578116325250a33a"
+      "sha256": "ecf2485117d686f2a9f827763c12ad85a62ca6a15cdd68bb393522804c0dd3fc"
     },
     "server.py": {
       "sha256": "673d8e96cf0bb1f4543fb9df43f853150c05a032ba0ba61cff40d53c563fbb80"
