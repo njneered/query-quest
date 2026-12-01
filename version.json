@@ -1,9 +1,9 @@
 {
-  "version": "1.8.0",
-  "notes": "A painted world map, a house to furnish for Georgia, Jalen's Boba Shop loyalty card, Princess Georgia outfits, and Charity joins the boss fights.",
+  "version": "1.9.2",
+  "notes": "Epic Meowtrix Keep music, a desert theme for the Sandbox, lofi boba beats, and arrival cutscenes for new areas.",
   "files": {
     "QueryQuest.html": {
-      "sha256": "c79c7423f33e3d534bb4ceb716a68d946fa9691d0870b67ff066a89529eefa43"
+      "sha256": "54ab9e7f243cbcf6f26faa2a7bf0e0d07e620ccb868fbe3f1396d09f1a742082"
     },
     "server.py": {
       "sha256": "673d8e96cf0bb1f4543fb9df43f853150c05a032ba0ba61cff40d53c563fbb80"
