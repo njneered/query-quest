@@ -1,9 +1,9 @@
 {
-  "version": "1.3.0",
-  "notes": "AdventureQuest-style battles and boss cutscenes!",
+  "version": "1.4.0",
+  "notes": "Save codes: move your progress between computers.",
   "files": {
     "QueryQuest.html": {
-      "sha256": "3946d002c4d816c2e283b299ae2ae63c0d69f3e13edf84378ba0967a140bf49f"
+      "sha256": "4fbafe2f9926fe5957b338c518c099ef8cb1e5a63af4fe4d578116325250a33a"
     },
     "server.py": {
       "sha256": "673d8e96cf0bb1f4543fb9df43f853150c05a032ba0ba61cff40d53c563fbb80"
