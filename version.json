@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "notes": "First release. Welcome to Query Quest!",
+  "files": {
+    "QueryQuest.html": {
+      "sha256": "270e440e4fb091740aeddf9be3f066c76d563acbae1a4fd9ac864a93f0744073"
+    },
+    "server.py": {
+      "sha256": "673d8e96cf0bb1f4543fb9df43f853150c05a032ba0ba61cff40d53c563fbb80"
+    }
+  }
+}
